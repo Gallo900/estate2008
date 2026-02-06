@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Estate 2008</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Georgia", serif;
+            background: linear-gradient(135deg, #ffe8e8, #fff7f2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 60px 70px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            text-align: center;
+            backdrop-filter: blur(6px);
+            animation: fadeIn 1s ease-out;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            color: #b03a48;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            color: #7a4a4a;
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+
+        .btn-maps {
+            padding: 16px 40px;
+            font-size: 20px;
+            background: #b03a48;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            box-shadow: 0 6px 18px rgba(176,58,72,0.4);
+        }
+
+        .btn-maps:hover {
+            background: #8e2e3a;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 22px rgba(176,58,72,0.5);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(25px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Estate 2008</h1>
+        <div class="subtitle"></div>
+
+        <button class="btn-maps" onclick="window.location.href='https://www.google.com/maps/place/La+Terrazza+Sul+Po+(+ex+%22La+Capannina%22+)/@45.1067565,10.0156079,17z/data=!3m1!4b1!4m6!3m5!1s0x4780fe921ce81c91:0xeffe2736ce42c54c!8m2!3d45.1067527!4d10.0181828!16s%2Fg%2F11fkr0mlwh?entry=ttu&g_ep=EgoyMDI2MDIwMy4wIKXMDSoASAFQAw%3D%3D';">
+            Torna al nostro primo bacio
+        </button>
+    </div>
+</body>
+</html>
